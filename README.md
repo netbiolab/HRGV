@@ -1,9 +1,9 @@
 <img width="80%" height="80%" alt="LOGO_1@2000x" src="https://github.com/user-attachments/assets/e81fbc4f-66e1-4337-8871-d0a03605f96b" />
 
 # HRGV: Human Reference Gut Virome
-HRGV provides 857,289 high-confidence human gut viral genomes representing 251,038 species-level vOTUs.
-HRGV protein database comprises 14 million non-redundant protein sequences, of which 66.3% are functionally annotated.
-90.6% of viral genomes in HRGV are linked to at least one host genome.
+#### HRGV provides 857,289 high-confidence human gut viral genomes representing 251,038 species-level vOTUs.
+#### HRGV protein database comprises 14 million non-redundant protein sequences, of which 66.3% are functionally annotated.
+#### 90.6% of viral genomes in HRGV are linked to at least one host genome.
 
 
 
