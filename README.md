@@ -1,13 +1,12 @@
-
 <img width="80%" height="80%" alt="LOGO_1@2000x" src="https://github.com/user-attachments/assets/e81fbc4f-66e1-4337-8871-d0a03605f96b" />
 
 # HRGV: Human Reference Gut Virome
-HRGV provides 857,289 high-confidence human gut viral genomes representing 251,038 species-level vOTUs, together with over 
-MRGV provides 109,778 high-confidence viral genomes representing 28,824 species-level vOTUs, together with over 46% of 1.3 million non-redundant viral protein sequences annotated using structure-informed PHROG assignments.
+HRGV provides 857,289 high-confidence human gut viral genomes representing 251,038 species-level vOTUs.
+HRGV protein database comprises 14 million non-redundant protein sequences, of which 66.3% are functionally annotated.
+90.6% of viral genomes in HRGV are linked to at least one host genome.
 
-**You can access and browse all MRGV data and information in https://doi.org/10.5281/zenodo.20115989**
-### Citation
->   Kim, HJ., Kim, N., Cha, J.H. et al. A genomic catalog of the mouse gut virome reveals features associated with ageing. Nat Commun (2026). https://doi.org/10.1038/s41467-026-75836-6
+
+
 
 ### License
 
@@ -20,10 +19,11 @@ This project is licensed under the [Creative Commons Attribution 4.0 Internation
 
 ## Overview of MRGV
 #### MRGV consists of 109,778 high-confidence vMAGs, represented by 28,824 species-level vOTUs
-<img width="80%" height="80%" alt="Main_page3" src="https://github.com/user-attachments/assets/9a4e73f0-89bc-4585-b975-4952a53fe3cc" />
+<img width="70%" height="70%" alt="HRGV_git_tree" src="https://github.com/user-attachments/assets/1ed84d1d-097a-4f84-b952-0093c3587da4" />
 
 ## MRGV construction pipeline
-<img width="5938" height="3297" alt="Nevigation tab_notab" src="https://github.com/user-attachments/assets/f270b077-0e91-4d08-982d-4bcbe02a297f" />
+<img width="6889" height="6515" alt="pipelin2" src="https://github.com/user-attachments/assets/d022bb04-58ac-4e36-8abd-b68864f20ca4" />
+
 
 ## MRGV Data
 ### 01. Metadata
