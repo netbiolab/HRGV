@@ -18,10 +18,10 @@ This project is licensed under the [Creative Commons Attribution 4.0 Internation
 [cc-by-shield]: https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg
 
 ## Overview of MRGV
-#### MRGV consists of 109,778 high-confidence vMAGs, represented by 28,824 species-level vOTUs
+#### Phylogenetic tree of 210,466 duplodnaviria vOTUs of HRGV
 <img width="70%" height="70%" alt="HRGV_git_tree" src="https://github.com/user-attachments/assets/1ed84d1d-097a-4f84-b952-0093c3587da4" />
 
-## MRGV construction pipeline
+## HRGV construction pipeline
 <img width="6889" height="6515" alt="pipelin2" src="https://github.com/user-attachments/assets/d022bb04-58ac-4e36-8abd-b68864f20ca4" />
 
 
