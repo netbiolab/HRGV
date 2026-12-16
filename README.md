@@ -25,34 +25,63 @@ This project is licensed under the [Creative Commons Attribution 4.0 Internation
 <img width="6889" height="6515" alt="pipelin2" src="https://github.com/user-attachments/assets/d022bb04-58ac-4e36-8abd-b68864f20ca4" />
 
 
-## MRGV Data
-### 01. Metadata
-| Data |Description| Link |
-| --- | --- | --- |
-|**MRGV_Representative_Metadata.tsv**|Metadata for 28,824 representative vMAGs|[Click to download (8.5MB)](https://zenodo.org/records/20115989/files/MRGV_Representative_Metadata.tsv?download=1)|
-|**MRGV_METADATA_ALL_GENOMES.csv**|Metadata for 109,778 All vMAGs|[Click to download (23.3MB)](https://zenodo.org/records/20115989/files/MRGV_All_Genomes_Metadata.tsv?download=1)|
+## HRGV Data
 
-### 02. MRGV Genomes
-| Data |Description| Link |
-| --- | --- | --- |
-|**MRGV_Representative_Genomes.tar.gz**|28,824 Representative vMAGs|[Click to download (498.9MB)](https://zenodo.org/records/20115989/files/MRGV_Representative_Genomes.tar.gz?download=1)|
-|**MRGV_All_Genomes.tar.gz**|109,778 vMAGs of MRGV All vMAGs|[Click to download (1.4GB)](https://zenodo.org/records/20115989/files/MRGV_All_Genomes.tar.gz?download=1)|
+The Human Reference Gut Virome (HRGV) comprises **857,289 viral genomes** grouped into **251,038 species-level viral operational taxonomic units (vOTUs)**. Genome sequences, metadata, protein resources, host-association data and Kraken2 databases are available on Zenodo.
 
-### 03. MRGV Protein clusters
-| Data |Description| Link |
-| --- | --- | --- |
-|**MRGV_PC_ID100.tar.gz**|A total of 1,376,499 CDS and metadata, clusterd with 100% AAI|[Click to download (234.3MB)](https://zenodo.org/records/20115989/files/MRGV_PC_ID100.tar.gz?download=1)|
-|**MRGV_PC_ID90 DB.tar.gz**|A total of 954,585 CDS and metadata, clusterd with 90% AAI|[Click to download (154.6MB)](https://zenodo.org/records/20115989/files/MRGV_PC_ID90.tar.gz?download=1)|
-|**MRGV_PC_ID70 DB.tar.gz**|A total of 746,733 CDS and metadata, clusterd with 70% AAI|[Click to download (121.6MB)](https://zenodo.org/records/20115989/files/MRGV_PC_ID70.tar.gz?download=1)|
-|**MRGV_PC_ID50 DB.tar.gz**|A total of 652,176 CDS and metadata, clusterd with 70% AAI|[Click to download (107.0MB)](https://zenodo.org/records/20115989/files/MRGV_PC_ID50.tar.gz?download=1)|
-|**MRGV_PC_ID30 DB.tar.gz**|A total of 625,774 CDS and metadata, clusterd with 70% AAI|[Click to download (102.1MB)](https://zenodo.org/records/20115989/files/MRGV_PC_ID30.tar.gz?download=1)|
+**Repository:** [HRGV on Zenodo](https://zenodo.org/records/24434073)  
+**DOI:** [10.5281/zenodo.24434073](https://doi.org/10.5281/zenodo.24434073)
 
-### 04. Kraken2 DB
-| Data |Description| Link |
+### 01. Genome metadata
+
+| File | Description | Download |
 | --- | --- | --- |
-|**MRGV_Repr_Kraken2DB.tar.gz**|Kraken2 DB for 28,824 representative vMAGs|[Click to download (1.5GB)](https://zenodo.org/records/20115989/files/MRGV_Repr_Kraken2DB.tar.gz?download=1)|
-|**MRGV_All_Variant_kraken2DB.tar.gz**|Kraken2 DB for 109,778 All vMAGs|[Click to download (3.4GB)](https://zenodo.org/records/20115989/files/MRGV_All_Variant_kraken2DB.tar.gz?download=1)|
-|**MRGV_MGBC_Combined_kraken2DB.tar.gz**|Kraken2 DB for 28,824 MRGV Repr vMAG + 26,640 MGBC Strain vMAGs|[Click to download (8.5GB)](https://zenodo.org/records/20115989/files/MGBC_26640_CONCAT_MRGV_REPR_kraken2DB.tar.gz?download=1)|
+| `HRGV_vOTU_REPR_GENOMES_META.tsv` | Metadata for representative genomes of 251,038 species-level vOTUs | [Download (69.1 MB)](https://zenodo.org/records/24434073/files/HRGV_vOTU_REPR_GENOMES_META.tsv?download=1) |
+| `HRGV_ALL_GENOMES_META.tsv` | Metadata for all 857,289 viral genomes | [Download (438.0 MB)](https://zenodo.org/records/24434073/files/HRGV_ALL_GENOMES_META.tsv?download=1) |
+
+### 02. Viral genomes
+
+| File | Description | Download |
+| --- | --- | --- |
+| `HRGV_ALL_GENOMES.tar.gz` | All 857,289 viral genomes in HRGV | [Download (11.27 GB)](https://zenodo.org/records/24434073/files/HRGV_ALL_GENOMES.tar.gz?download=1) |
+
+### 03. Proteins and protein clusters
+
+| File | Description | Download |
+| --- | --- | --- |
+| `HRGV_54235010_ALL_PROTEINS.tar.gz` | All 54,235,010 predicted protein sequences | [Download (9.46 GB)](https://zenodo.org/records/24434073/files/HRGV_54235010_ALL_PROTEINS.tar.gz?download=1) |
+| `HRGV_PC100.tar.gz` | 14,011,230 protein clusters at 100% amino acid sequence identity | [Download (7.40 GB)](https://zenodo.org/records/24434073/files/HRGV_PC100.tar.gz?download=1) |
+| `HRGV_PC90.tar.gz` | 4,952,400 protein clusters at 90% amino acid sequence identity | [Download (3.30 GB)](https://zenodo.org/records/24434073/files/HRGV_PC90.tar.gz?download=1) |
+| `HRGV_PC70.tar.gz` | 2,959,662 protein clusters at 70% amino acid sequence identity | [Download (2.44 GB)](https://zenodo.org/records/24434073/files/HRGV_PC70.tar.gz?download=1) |
+| `HRGV_PC50.tar.gz` | 2,285,945 protein clusters at 50% amino acid sequence identity | [Download (2.17 GB)](https://zenodo.org/records/24434073/files/HRGV_PC50.tar.gz?download=1) |
+| `HRGV_PC30.tar.gz` | 2,059,903 protein clusters at 30% amino acid sequence identity | [Download (2.08 GB)](https://zenodo.org/records/24434073/files/HRGV_PC30.tar.gz?download=1) |
+*Each file contains amino acid sequences of representatives and corresponding functional annotation metadata*
+
+### 04. Virus–host associations
+
+| File | Description | Download |
+| --- | --- | --- |
+| `HRGV_251038_MQHC_vOTU_LEVEL_HOST_META.tsv` | Host-association metadata at the vOTU level | [Download (35.9 MB)](https://zenodo.org/records/24434073/files/HRGV_251038_MQHC_vOTU_LEVEL_HOST_META.tsv?download=1) |
+| `HRGV_CRISPR_INTEGRATION_non_redundant_profile.tsv.gz` | Non-redundant virus–host association profiles combining CRISPR and integration evidence | [Download (595.3 MB)](https://zenodo.org/records/24434073/files/HRGV_CRISPR_INTEGRATION_non_redundant_profile.tsv.gz?download=1) |
+| `HRGV_857289_HRGMv2_NR_155221_CRISPR_BLASTN_FLTR.tsv.gz` | Filtered CRISPR spacer BLASTN matches supporting virus–host associations | [Download (1.31 GB)](https://zenodo.org/records/24434073/files/HRGV_857289_HRGMv2_NR_155221_CRISPR_BLASTN_FLTR.tsv.gz?download=1) |
+| `HRGV_HOST_INTEGRATION_META.csv` | Viral genome integration metadata | [Download (602.4 MB)](https://zenodo.org/records/24434073/files/HRGV_HOST_INTEGRATION_META.csv?download=1) |
+| `HRGV_HOST_BREATH_METADATA.csv` | Inferred viral host-range metadata | [Download (219.4 MB)](https://zenodo.org/records/24434073/files/HRGV_HOST_BREATH_METADATA.csv?download=1) |
+
+### 05. tRNA annotations
+
+| File | Description | Download |
+| --- | --- | --- |
+| `HRGV_tRNA_META.tsv` | Predicted tRNA annotations for HRGV genomes | [Download (122.8 MB)](https://zenodo.org/records/24434073/files/HRGV_tRNA_META.tsv?download=1) |
+
+### 06. Kraken2 databases
+
+| File | Description | Download |
+| --- | --- | --- |
+| `HRGV_vOTU_REPR_KRAKEN2_DB.tar.gz` | Kraken2 database based on vOTU representative genomes | [Download (9.50 GB)](https://zenodo.org/records/24434073/files/HRGV_vOTU_REPR_KRAKEN2_DB.tar.gz?download=1) |
+| `HRGV_CONCAT_VARIANT_KRAKEN2_DB.tar.gz` | Kraken2 database: concatenated-variant version | [Download (18.64 GB)](https://zenodo.org/records/24434073/files/HRGV_CONCAT_VARIANT_KRAKEN2_DB.tar.gz?download=1) |
+| `HRGV_CONCAT_vOTUs_KRAKEN2_DB.tar.gz` | Kraken2 database: concatenated-vOTU version | [Download (16.92 GB)](https://zenodo.org/records/24434073/files/HRGV_CONCAT_vOTUs_KRAKEN2_DB.tar.gz?download=1) |
+
+
 
 ## Data related to Aginig prediction for MRGV anlaysis (Directory: Data)
 ### 0.Data
