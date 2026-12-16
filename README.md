@@ -82,7 +82,4 @@ The Human Reference Gut Virome (HRGV) comprises **857,289 viral genomes** groupe
 | `HRGV_CONCAT_vOTUs_KRAKEN2_DB.tar.gz` | Kraken2 database: concatenated-vOTU version | [Download (16.92 GB)](https://zenodo.org/records/24434073/files/HRGV_CONCAT_vOTUs_KRAKEN2_DB.tar.gz?download=1) |
 
 
->  * Uniqueness.py : Calculate Uniqueness based on distance matrix, with/without cage mates
->  * Maaslin2.R : Running Masslin2 to extract significantly differential viral taxa
->  * XGBoostRegressor.py : Running XGBoostRegressor to predict mice ages using viral genus abundance table
 
